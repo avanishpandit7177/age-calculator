@@ -1,0 +1,155 @@
+/* Basic Page styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, rgb(58, 104, 220), rgb(77, 59, 178));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Calculator card */
+.calculator {
+    background: white;
+    padding: 40px 35px;
+    border-radius: 22px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+    animation: appear 0.8s ease;
+}
+
+/* Birthday icon */
+.icon {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+/* Heading */
+h1 {
+    color: #4338ca;
+    font: 32px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+/* Date input */
+label {
+    display: block;
+    text-align: left;
+    color: #333;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    border-radius: 10px;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 8px rgba(102, 126, 234, 0.3);
+}
+
+/* buttons */
+
+.buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+button {
+    flex: 1;
+    padding: 14px 10px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translate(-3px);
+    box-shadow: 0 7px 15px rgba(102, 126, 234, 0.35);
+}
+
+.reset {
+    background: #e9e9ef;
+    color: #444;
+
+}
+
+.reset:hover {
+    background: #D8D8E2;
+    box-shadow: none;
+}
+
+/* result section */
+.result-box h2 {
+    color: #4338ca;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+#ageResult {
+    color: #333;
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.7;
+}
+
+/* footer */
+.footer {
+    margin-top: 25px;
+    color: #999;
+    font-size: 12px;
+}
+
+/* Animation */
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 480px) {
+    .calculator {
+        padding: 30px 20px;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+
+    .buttons {
+        flex-direction: column;
+    }
+}

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="calculator">
+            <div class="icon">🎂</div>
+            <h1>Age Calculator</h1>
+            <p class="subtitle">
+                Discover your exact age in years, months and days.
+            </p>
+            <label for="dob">Enter Your Date of Birth</label>
+            <input type="date" id="dob" min="1900-01-01">
+            <div class="buttons">
+                <button type="button" id="calculateBtn">Calculate Age</button>
+                <button type="button" id="resetBtn" class="reset">Reset</button>
+            </div>
+            <div class="result-box">
+                <h2>Your Age</h2>
+                <p id="ageResult">
+                    Your age will appear here
+                </p>
+            </div>
+            <p class="footer">
+                Created By Avanish Dubey
+            </p>
+
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
